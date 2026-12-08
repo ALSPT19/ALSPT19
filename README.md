@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Afonso Lopes Soeiro 👋
+# Hi there, I'm Afonso Soeiro 👋
 
 **M.Sc. Computer Engineering Student & Software Developer** based in Lisbon, Portugal 🇵🇹
 
