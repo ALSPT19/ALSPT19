@@ -62,7 +62,6 @@ Previously, I completed a **600-hour Software Developer internship** at **Protó
 - **Software Developer (Intern)** — *Protótipo - Sistemas de Informação, S.A.*
   - Completed a 600-hour professional software development internship (Final Grade: **18.9/20**), working primarily with **Flutter**, **Dart**, and **Android Studio**.
 - **IT Systems Management & Programming Technician (EQF Level 4)** — *Escola Secundária Vergílio Ferreira* (Final Grade: **16/20**)
-- **Volunteer** — *Banco Alimentar Contra a Fome (Lisboa)*
 
 ---
 
